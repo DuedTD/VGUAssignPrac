@@ -1,0 +1,50 @@
+Question 2: Printing a rectangular pattern
+In order to print a 3x4, we can follow the following graph:
+
+		   y(columns)
+		  ****
+		x ****
+	(rows)****
+
+We first initialize the outer loop with i -> x represents for each row:
+We then runs the inner loops with j -> y represents for each columns:
+Inisde the inner loops, we use print("*", end="")
+(end="") is necessary since the default end of print() is (end="\n") which will automatically start a newline after that print() function.
+After the inner loop, we make move to the newline, this is where the newline-producing part print() belongs.
+
+Therefore, the process is completed.
+
+Pseudocode:
+for i -> x [0,2]:
+	for j -> y [0,3]:
+		print("*", end="")
+	print()
+
+Solution: (.py)
+for i in range(3):
+	for j in range(4):
+		print("*", end="")
+	print()
+	
+IF: The newline-producing function print() is INSIDE the INNER LOOP.
+
+Code:
+for i in range(3):
+	for j in range(4):
+		print("*", end="")
+		print()
+	
+After printing one character *, the process will automatically start a newline
+Therefore, the output may result:
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*

@@ -1,0 +1,10 @@
+An Algorithm is a process contains many steps in order to solve specific problems
+Algorithm focuses on Reducing and Optimizing Runtime
+Mostly, an algorithm will take less steps than a loop-in-loop process aka Bruteforce
+
+Algorithm will use a more logical and mathematical way to solve problem instead of using multiple loops to find the solution
+Eg. DFS/BFS we have Dijkstra
+	For Datas or Sum we have DP/Dynamic Programming
+
+Each step must be clear since they require accuracy
+Algorithm needs finite number of steps, otherwise the process will be as slow as a Bruteforce process and may be exceed run time

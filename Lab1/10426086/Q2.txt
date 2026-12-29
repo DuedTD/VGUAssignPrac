@@ -1,0 +1,46 @@
+Extracting a number's digits:
+Let n be a positive number
+For Instance, n = 738
+
+To extract its units, tens, hundreds digits, ... 
+We will use two expressions:
+//: Floor division / Division but get only the integer
+% : Getting the remainder / Modulo
+
+Eg. 5 // 2 = 2  (remainder: 1 is discarded)
+	5 % 2 = 1   (We get the remainder)
+	
+So In order to extract these units
+Let z be the current number
+We continuously use (z % 10 / z mod 10) then Floor Division the z by 10 until z <= 0
+	
+Eg. n = 738
+738 % 10 = 8 -> print out 8
+738 //= 10 = 73
+
+73 % 10 = 3 -> print out 3
+73 //= 10 = 7
+
+7 % 10 = 7 -> print out 7
+7 //= 10 = 0 -> The Loop Stopped
+
+We may use while loop to solve this problem
+Pseudocode:
+n = get input of n
+convert n to integer
+
+while(n > 0):
+	dig = n % 10
+	print(dig)
+	n //= 10
+
+
+Solution: (.py)
+n = int(input())
+
+while(n > 0):
+	dig = n % 10
+	print(dig)
+	n //= 10
+	
+Not only did this go from three-digit numbers but can also to up to atleast 10^5-digit numbers
